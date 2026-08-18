@@ -1,3 +1,11 @@
+> **Este prototipo fue absorbido por [`guestcore-hub`](https://github.com/carvanestor3-maker/guestcore-hub).**
+> `guestcore-hub` ya implementa una versión más completa del mismo sistema de
+> reportes de huéspedes (`reportes_disturbios`), con auth real (Supabase),
+> suscripciones y KYC. El desarrollo activo sigue ahí; lo puntual que faltaba
+> acá (score/nivel de riesgo, estado de verificación de reportes, límite de
+> consultas gratis para proveedores sin suscripción) se portó como parte de
+> esa fusión. Este repo queda como referencia.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
